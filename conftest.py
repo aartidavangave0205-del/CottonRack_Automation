@@ -15,6 +15,3 @@ def setup(request):
     yield
     print("\n--- Closing browser ---")
     driver.quit()
-s="hello"
-rev=""
-    i in s:
